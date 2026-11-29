@@ -1,0 +1,175 @@
+resource_id,service,region,recommendation
+RES-1005,EC2,ap-south-1,Investigate high CPU utilization and consider scaling.
+RES-1014,S3,ap-south-1,Investigate high memory utilization.
+RES-1017,EC2,us-east-1,Review resource downsizing due to low CPU utilization and relatively high cost.
+RES-1018,EC2,eu-west-1,Review resource downsizing due to low CPU utilization and relatively high cost.
+RES-1019,EC2,eu-west-1,Investigate high CPU utilization and consider scaling.
+RES-1025,RDS,eu-west-1,Review resource downsizing due to low CPU utilization and relatively high cost.
+RES-1032,S3,eu-west-1,Investigate high memory utilization.
+RES-1034,RDS,eu-west-1,Investigate high memory utilization.
+RES-1037,EC2,eu-west-1,Investigate high memory utilization.
+RES-1042,RDS,eu-west-1,Investigate high memory utilization.
+RES-1043,RDS,ap-south-1,Review resource downsizing due to low CPU utilization and relatively high cost.
+RES-1045,EC2,ap-south-1,Investigate high CPU utilization and consider scaling.
+RES-1063,S3,us-east-1,Review resource downsizing due to low CPU utilization and relatively high cost.
+RES-1064,RDS,us-east-1,Investigate high CPU utilization and consider scaling.
+RES-1065,S3,us-east-1,Investigate high memory utilization.
+RES-1072,S3,us-east-1,Investigate high CPU utilization and consider scaling.
+RES-1074,RDS,us-east-1,Investigate high CPU utilization and consider scaling.
+RES-1076,EC2,eu-west-1,Review resource downsizing due to low CPU utilization and relatively high cost.
+RES-1078,RDS,us-east-1,Review resource downsizing due to low CPU utilization and relatively high cost.
+RES-1079,S3,us-east-1,Review resource downsizing due to low CPU utilization and relatively high cost.
+RES-1080,Lambda,us-east-1,Investigate high CPU utilization and consider scaling.
+RES-1088,Lambda,ap-south-1,Investigate high CPU utilization and consider scaling.
+RES-1100,CloudFront,eu-west-1,Investigate high memory utilization.
+RES-1104,EC2,ap-south-1,Investigate high CPU utilization and consider scaling.
+RES-1107,Lambda,ap-south-1,Investigate high memory utilization.
+RES-1109,S3,us-east-1,Review resource downsizing due to low CPU utilization and relatively high cost.
+RES-1111,Lambda,ap-south-1,Investigate high memory utilization.
+RES-1112,Lambda,us-east-1,Investigate high memory utilization.
+RES-1116,RDS,us-east-1,Investigate high memory utilization.
+RES-1117,RDS,us-east-1,Review resource downsizing due to low CPU utilization and relatively high cost.
+RES-1125,RDS,us-east-1,Review resource downsizing due to low CPU utilization and relatively high cost.
+RES-1126,RDS,us-east-1,Investigate high CPU utilization and consider scaling.
+RES-1128,RDS,ap-south-1,Investigate high CPU utilization and consider scaling.
+RES-1136,EC2,us-east-1,Investigate high CPU utilization and consider scaling.
+RES-1140,EC2,us-east-1,Investigate high memory utilization.
+RES-1141,CloudFront,eu-west-1,Investigate high CPU utilization and consider scaling.
+RES-1143,CloudFront,ap-south-1,Investigate high memory utilization.
+RES-1145,EC2,ap-south-1,Investigate high memory utilization.
+RES-1149,CloudFront,ap-south-1,Investigate high CPU utilization and consider scaling.
+RES-1150,RDS,us-east-1,Investigate high CPU utilization and consider scaling.
+RES-1151,Lambda,ap-south-1,Review resource downsizing due to low CPU utilization and relatively high cost.
+RES-1152,RDS,us-east-1,Review resource downsizing due to low CPU utilization and relatively high cost.
+RES-1156,S3,ap-south-1,Investigate high CPU utilization and consider scaling.
+RES-1162,RDS,ap-south-1,Investigate high memory utilization.
+RES-1165,CloudFront,eu-west-1,Investigate high CPU utilization and consider scaling.
+RES-1170,CloudFront,us-east-1,Investigate high CPU utilization and consider scaling.
+RES-1175,EC2,ap-south-1,Investigate high memory utilization.
+RES-1177,S3,ap-south-1,Investigate high CPU utilization and consider scaling.
+RES-1198,CloudFront,eu-west-1,Review resource downsizing due to low CPU utilization and relatively high cost.
+RES-1212,CloudFront,eu-west-1,Review resource downsizing due to low CPU utilization and relatively high cost.
+RES-1213,Lambda,ap-south-1,Investigate high memory utilization.
+RES-1215,RDS,eu-west-1,Review resource downsizing due to low CPU utilization and relatively high cost.
+RES-1218,RDS,eu-west-1,Investigate high memory utilization.
+RES-1220,S3,eu-west-1,Investigate high CPU utilization and consider scaling.
+RES-1222,Lambda,ap-south-1,Investigate high CPU utilization and consider scaling.
+RES-1227,RDS,us-east-1,Review resource downsizing due to low CPU utilization and relatively high cost.
+RES-1228,CloudFront,us-east-1,Investigate high memory utilization.
+RES-1238,EC2,us-east-1,Investigate high memory utilization.
+RES-1240,CloudFront,us-east-1,Investigate high CPU utilization and consider scaling.
+RES-1244,RDS,ap-south-1,Investigate high CPU utilization and consider scaling.
+RES-1248,Lambda,us-east-1,Investigate high CPU utilization and consider scaling.
+RES-1252,CloudFront,us-east-1,Review resource downsizing due to low CPU utilization and relatively high cost.
+RES-1253,S3,ap-south-1,Investigate high CPU utilization and consider scaling.
+RES-1258,S3,eu-west-1,Review resource downsizing due to low CPU utilization and relatively high cost.
+RES-1260,Lambda,us-east-1,Investigate high CPU utilization and consider scaling.
+RES-1261,Lambda,us-east-1,Investigate high CPU utilization and consider scaling.
+RES-1262,Lambda,ap-south-1,Investigate high CPU utilization and consider scaling.
+RES-1263,CloudFront,us-east-1,Investigate high CPU utilization and consider scaling.
+RES-1264,EC2,eu-west-1,Investigate high CPU utilization and consider scaling.
+RES-1265,CloudFront,eu-west-1,Investigate high CPU utilization and consider scaling.
+RES-1273,EC2,ap-south-1,Investigate high CPU utilization and consider scaling.
+RES-1278,Lambda,eu-west-1,Investigate high CPU utilization and consider scaling.
+RES-1281,CloudFront,ap-south-1,Review resource downsizing due to low CPU utilization and relatively high cost.
+RES-1283,CloudFront,eu-west-1,Investigate high CPU utilization and consider scaling.
+RES-1284,RDS,eu-west-1,Investigate high CPU utilization and consider scaling.
+RES-1286,CloudFront,ap-south-1,Investigate high CPU utilization and consider scaling.
+RES-1289,EC2,us-east-1,Investigate high CPU utilization and consider scaling.
+RES-1290,Lambda,ap-south-1,Review resource downsizing due to low CPU utilization and relatively high cost.
+RES-1293,S3,us-east-1,Review resource downsizing due to low CPU utilization and relatively high cost.
+RES-1295,RDS,ap-south-1,Review resource downsizing due to low CPU utilization and relatively high cost.
+RES-1302,EC2,eu-west-1,Investigate high CPU utilization and consider scaling.
+RES-1303,S3,us-east-1,Review resource downsizing due to low CPU utilization and relatively high cost.
+RES-1311,S3,us-east-1,Investigate high CPU utilization and consider scaling.
+RES-1319,EC2,eu-west-1,Investigate high memory utilization.
+RES-1323,CloudFront,ap-south-1,Investigate high CPU utilization and consider scaling.
+RES-1324,Lambda,eu-west-1,Investigate high CPU utilization and consider scaling.
+RES-1330,CloudFront,ap-south-1,Investigate high CPU utilization and consider scaling.
+RES-1333,EC2,ap-south-1,Review resource downsizing due to low CPU utilization and relatively high cost.
+RES-1335,EC2,eu-west-1,Investigate high CPU utilization and consider scaling.
+RES-1337,CloudFront,ap-south-1,Investigate high CPU utilization and consider scaling.
+RES-1339,S3,us-east-1,Investigate high CPU utilization and consider scaling.
+RES-1351,RDS,ap-south-1,Investigate high memory utilization.
+RES-1357,Lambda,ap-south-1,Review resource downsizing due to low CPU utilization and relatively high cost.
+RES-1366,Lambda,us-east-1,Investigate high CPU utilization and consider scaling.
+RES-1379,EC2,eu-west-1,Investigate high CPU utilization and consider scaling.
+RES-1383,RDS,ap-south-1,Investigate high memory utilization.
+RES-1384,EC2,eu-west-1,Investigate high memory utilization.
+RES-1385,Lambda,ap-south-1,Investigate high memory utilization.
+RES-1387,CloudFront,eu-west-1,Investigate high memory utilization.
+RES-1388,EC2,us-east-1,Investigate high CPU utilization and consider scaling.
+RES-1390,CloudFront,ap-south-1,Investigate high CPU utilization and consider scaling.
+RES-1393,RDS,ap-south-1,Investigate high CPU utilization and consider scaling.
+RES-1399,S3,us-east-1,Review resource downsizing due to low CPU utilization and relatively high cost.
+RES-1405,Lambda,eu-west-1,Investigate high memory utilization.
+RES-1406,S3,us-east-1,Review resource downsizing due to low CPU utilization and relatively high cost.
+RES-1412,CloudFront,us-east-1,Review resource downsizing due to low CPU utilization and relatively high cost.
+RES-1413,CloudFront,us-east-1,Investigate high CPU utilization and consider scaling.
+RES-1418,CloudFront,ap-south-1,Investigate high memory utilization.
+RES-1432,S3,us-east-1,Investigate high memory utilization.
+RES-1433,RDS,eu-west-1,Investigate high CPU utilization and consider scaling.
+RES-1435,RDS,us-east-1,Investigate high CPU utilization and consider scaling.
+RES-1436,RDS,ap-south-1,Review resource downsizing due to low CPU utilization and relatively high cost.
+RES-1437,EC2,ap-south-1,Investigate high memory utilization.
+RES-1442,S3,us-east-1,Investigate high memory utilization.
+RES-1444,Lambda,eu-west-1,Review resource downsizing due to low CPU utilization and relatively high cost.
+RES-1446,EC2,us-east-1,Investigate high CPU utilization and consider scaling.
+RES-1449,RDS,ap-south-1,Investigate high memory utilization.
+RES-1450,CloudFront,ap-south-1,Review resource downsizing due to low CPU utilization and relatively high cost.
+RES-1457,RDS,ap-south-1,Investigate high memory utilization.
+RES-1461,EC2,eu-west-1,Investigate high CPU utilization and consider scaling.
+RES-1463,CloudFront,us-east-1,Investigate high memory utilization.
+RES-1466,Lambda,ap-south-1,Investigate high CPU utilization and consider scaling.
+RES-1467,CloudFront,eu-west-1,Investigate high CPU utilization and consider scaling.
+RES-1471,EC2,us-east-1,Investigate high CPU utilization and consider scaling.
+RES-1472,Lambda,us-east-1,Investigate high CPU utilization and consider scaling.
+RES-1481,Lambda,ap-south-1,Investigate high CPU utilization and consider scaling.
+RES-1488,S3,eu-west-1,Investigate high CPU utilization and consider scaling.
+RES-1490,Lambda,us-east-1,Investigate high CPU utilization and consider scaling.
+RES-1493,CloudFront,us-east-1,Review resource downsizing due to low CPU utilization and relatively high cost.
+RES-1495,S3,ap-south-1,Investigate high memory utilization.
+RES-1497,CloudFront,ap-south-1,Investigate high CPU utilization and consider scaling.
+RES-1507,EC2,eu-west-1,Review resource downsizing due to low CPU utilization and relatively high cost.
+RES-1515,RDS,eu-west-1,Investigate high CPU utilization and consider scaling.
+RES-1519,S3,us-east-1,Investigate high memory utilization.
+RES-1520,S3,us-east-1,Investigate high memory utilization.
+RES-1534,S3,ap-south-1,Investigate high memory utilization.
+RES-1544,Lambda,us-east-1,Investigate high memory utilization.
+RES-1546,S3,eu-west-1,Investigate high memory utilization.
+RES-1553,EC2,eu-west-1,Investigate high CPU utilization and consider scaling.
+RES-1560,CloudFront,us-east-1,Investigate high CPU utilization and consider scaling.
+RES-1562,CloudFront,eu-west-1,Investigate high CPU utilization and consider scaling.
+RES-1564,Lambda,ap-south-1,Investigate high CPU utilization and consider scaling.
+RES-1567,EC2,us-east-1,Review resource downsizing due to low CPU utilization and relatively high cost.
+RES-1583,CloudFront,ap-south-1,Investigate high CPU utilization and consider scaling.
+RES-1585,RDS,eu-west-1,Investigate high memory utilization.
+RES-1597,EC2,eu-west-1,Review resource downsizing due to low CPU utilization and relatively high cost.
+RES-1602,Lambda,eu-west-1,Investigate high memory utilization.
+RES-1603,S3,us-east-1,Review resource downsizing due to low CPU utilization and relatively high cost.
+RES-1606,CloudFront,eu-west-1,Investigate high CPU utilization and consider scaling.
+RES-1607,S3,us-east-1,Investigate high CPU utilization and consider scaling.
+RES-1608,EC2,ap-south-1,Review resource downsizing due to low CPU utilization and relatively high cost.
+RES-1609,Lambda,eu-west-1,Investigate high memory utilization.
+RES-1610,EC2,ap-south-1,Investigate high memory utilization.
+RES-1614,RDS,ap-south-1,Investigate high memory utilization.
+RES-1622,S3,eu-west-1,Investigate high CPU utilization and consider scaling.
+RES-1624,EC2,ap-south-1,Investigate high CPU utilization and consider scaling.
+RES-1630,EC2,eu-west-1,Investigate high CPU utilization and consider scaling.
+RES-1637,RDS,eu-west-1,Investigate high memory utilization.
+RES-1642,EC2,eu-west-1,Investigate high memory utilization.
+RES-1647,CloudFront,ap-south-1,Investigate high CPU utilization and consider scaling.
+RES-1651,S3,eu-west-1,Investigate high memory utilization.
+RES-1660,CloudFront,eu-west-1,Investigate high memory utilization.
+RES-1661,EC2,eu-west-1,Investigate high CPU utilization and consider scaling.
+RES-1663,S3,ap-south-1,Investigate high CPU utilization and consider scaling.
+RES-1670,CloudFront,eu-west-1,Investigate high CPU utilization and consider scaling.
+RES-1672,CloudFront,ap-south-1,Investigate high memory utilization.
+RES-1674,CloudFront,eu-west-1,Review resource downsizing due to low CPU utilization and relatively high cost.
+RES-1677,EC2,us-east-1,Investigate high CPU utilization and consider scaling.
+RES-1684,EC2,eu-west-1,Investigate high CPU utilization and consider scaling.
+RES-1688,S3,ap-south-1,Investigate high CPU utilization and consider scaling.
+RES-1698,RDS,ap-south-1,Investigate high CPU utilization and consider scaling.
+RES-1700,Lambda,eu-west-1,Review resource downsizing due to low CPU utilization and relatively high cost.
+RES-1709,CloudFront,us-east-1,Investigate high memory utilization.
+RES-1712,Lambda,us-east-1,Review resource downsizing due to low CPU utilization and relatively high cost.

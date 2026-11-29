@@ -1,0 +1,6 @@
+service,cost_inr
+CloudFront,32851.66
+EC2,41093.72
+Lambda,31918.48
+RDS,36449.71
+S3,34775.91
