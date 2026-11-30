@@ -2,15 +2,19 @@
 
 A Python-based cloud infrastructure analytics dashboard for resource monitoring, cost analysis, anomaly detection, forecasting, and infrastructure optimization recommendations.
 
----
+## 🌐 Live Demo
+
+🚀 **Access the Live Dashboard:**
+
+[Cloud Infrastructure Data Analytics – Live Dashboard](https://cloud-infrastructure-data-analytics.streamlit.app/)
+
+Explore interactive cloud infrastructure analytics, resource utilization, cost monitoring, anomaly detection, forecasting, and optimization recommendations.
 
 ## 📌 Project Overview
 
-**Cloud Infrastructure Data Analytics** is a data analytics project designed to analyze cloud infrastructure metrics and visualize resource utilization and infrastructure costs through an interactive dashboard.
+Cloud Infrastructure Data Analytics is a Python-based data analytics project designed to analyze cloud infrastructure metrics and visualize resource utilization and infrastructure costs through an interactive dashboard.
 
 The project generates a synthetic cloud infrastructure dataset and applies data preprocessing, analytical techniques, anomaly detection, forecasting, and rule-based recommendations to provide insights into infrastructure performance and spending.
-
----
 
 ## 🚀 Features
 
@@ -26,8 +30,6 @@ The project generates a synthetic cloud infrastructure dataset and applies data 
 * 🎛️ Interactive Dashboard Filters
 * 📥 CSV Data Export
 * 📄 PDF Report Generation
-
----
 
 ## 📸 Dashboard Preview
 
@@ -67,8 +69,6 @@ The project generates a synthetic cloud infrastructure dataset and applies data 
 
 ![PDF Report](screenshots/pdf_report.png)
 
----
-
 ## 📊 Dataset
 
 The project uses a synthetically generated dataset containing **720 infrastructure records**.
@@ -99,8 +99,6 @@ The project uses a synthetically generated dataset containing **720 infrastructu
 
 > **Note:** This project uses synthetic data for academic, analytical, and demonstration purposes. It does not represent actual cloud provider infrastructure monitoring or billing data.
 
----
-
 ## 🛠️ Technologies Used
 
 | Technology   | Purpose                        |
@@ -117,8 +115,6 @@ The project uses a synthetically generated dataset containing **720 infrastructu
 | Git          | Version control                |
 | GitHub       | Project hosting                |
 
----
-
 ## 🧠 Analytics Modules
 
 ### 💰 Cost Analytics
@@ -131,17 +127,15 @@ Visualizes CPU and memory utilization to understand infrastructure usage pattern
 
 ### 🚨 Anomaly Detection
 
-Uses the **Isolation Forest** algorithm to identify unusual infrastructure usage patterns.
+Uses the Isolation Forest algorithm to identify unusual infrastructure usage patterns.
 
 ### 🔮 Cost Forecasting
 
-Uses **Linear Regression** to generate an illustrative infrastructure cost forecast.
+Uses Linear Regression to generate an illustrative infrastructure cost forecast.
 
 ### 💡 Optimization Recommendations
 
 Generates rule-based suggestions using infrastructure utilization and analytical metrics.
-
----
 
 ## ⚙️ Installation and Setup
 
@@ -177,9 +171,7 @@ python -m venv .venv
 pip install -r requirements.txt
 ```
 
----
-
-## ▶️ Run the Dashboard
+## ▶️ Run the Dashboard Locally
 
 Start the Streamlit application:
 
@@ -187,9 +179,7 @@ Start the Streamlit application:
 python -m streamlit run app.py
 ```
 
-After execution, open the local URL displayed in the terminal to access the interactive dashboard.
-
----
+After execution, open the local URL displayed in the terminal to access the dashboard.
 
 ## 📁 Project Structure
 
@@ -237,8 +227,6 @@ Cloud-Infrastructure-Data-Analytics/
 └── README.md
 ```
 
----
-
 ## 🎯 Project Objectives
 
 * Analyze cloud infrastructure resource utilization.
@@ -250,8 +238,6 @@ Cloud-Infrastructure-Data-Analytics/
 * Develop an interactive analytics dashboard.
 * Generate downloadable analytics reports.
 
----
-
 ## 👨‍💻 Author
 
 **Batchu Gowtham**
@@ -259,6 +245,11 @@ Cloud-Infrastructure-Data-Analytics/
 Computer Science and Engineering (IoT) Student
 
 GitHub: [@batchugowtham](https://github.com/batchugowtham)
+
+## 🔗 Project Links
+
+* **Live Dashboard:** https://cloud-infrastructure-data-analytics.streamlit.app/
+* **GitHub Repository:** https://github.com/batchugowtham/Cloud-Infrastructure-Data-Analytics
 
 ---
 
