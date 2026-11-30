@@ -41,7 +41,7 @@ The project generates a synthetic cloud infrastructure dataset and applies data 
 
 ### 3. Resource Utilization
 
-![Resource Utilization](screenshots/resourse_utilization.png)
+![Resource Utilization](screenshots/resource_utilization.png)
 
 ### 4. Anomaly Detection
 
@@ -51,9 +51,9 @@ The project generates a synthetic cloud infrastructure dataset and applies data 
 
 ![Cost Forecasting](screenshots/cost_forecast.png)
 
-### 6. Cost Forecasting
+### 6. Cost Forecasting – Additional View
 
-![Cost Forecasting](screenshots/cost_forecast.png%20\(2\).png)
+![Cost Forecasting Additional View](screenshots/cost_forecast.png%20\(2\).png)
 
 ### 7. Optimization Recommendations
 
@@ -214,7 +214,7 @@ Cloud-Infrastructure-Data-Analytics/
 ├── screenshots/
 │   ├── dashboard_overview.png
 │   ├── cost_analytics.png
-│   ├── resourse_utilization.png
+│   ├── resource_utilization.png
 │   ├── anomaly_detection.png
 │   ├── cost_forecast.png
 │   ├── cost_forecast.png (2).png
