@@ -51,9 +51,9 @@ The project generates a synthetic cloud infrastructure dataset and applies data 
 
 ![Cost Forecasting](screenshots/cost_forecast.png)
 
-### 6. CPU and Memory Analysis
+### 6. Cost Forecasting
 
-![CPU and Memory Analysis](screenshots/cost_forcasting\(2\).png)
+![Cost Forecasting](screenshots/cost_forecast.png%20\(2\).png)
 
 ### 7. Optimization Recommendations
 
@@ -217,7 +217,7 @@ Cloud-Infrastructure-Data-Analytics/
 │   ├── resourse_utilization.png
 │   ├── anomaly_detection.png
 │   ├── cost_forecast.png
-│   ├── cost_forcasting(2).png
+│   ├── cost_forecast.png (2).png
 │   ├── optimization_recommendations.png
 │   ├── infrastructure_data.png
 │   └── pdf_report.png
